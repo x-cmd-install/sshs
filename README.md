@@ -37,22 +37,22 @@ Total: **2,100** lines of code across **27** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,662 · **Forks**: 62 · **Open issues**: 86 · **Contributors**: 12
+- **Stars**: 1,662 · **Forks**: 63 · **Open issues**: 86 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 31 · **Open PRs**: 8 · **Closed issues**: 67 · **Open issues**: 19 · **Commits**: 196
+- **Releases**: 36 · **Merged PRs**: 31 · **Open PRs**: 9 · **Closed issues**: 67 · **Open issues**: 19 · **Commits**: 196
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 1 | 0 | 3 | 0 |
-| last180d | 2026-06-21 | 1 | 2 | 2 | 1 | 3 | 29 |
-| 360d | 2025-12-23 | 1 | 3 | 4 | 1 | 4 | 31 |
-| last720d | 2024-12-28 | 6 | 11 | 8 | 12 | 9 | 49 |
+| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 2 | 0 | 3 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 2 | 0 | 3 | 0 |
+| last180d | 2026-06-22 | 1 | 2 | 3 | 1 | 3 | 29 |
+| 360d | 2025-12-24 | 1 | 3 | 5 | 1 | 4 | 31 |
+| last720d | 2024-12-29 | 6 | 11 | 9 | 12 | 9 | 49 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for sshs lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:16:53Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:26Z._
